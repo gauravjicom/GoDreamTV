@@ -33,7 +33,8 @@
 ### 5. Deep Glass Visual Customization & Layouts
 - Independent **15-step Transparency Sliders (`Solid` to `Clear`)** for **Menus & Settings** and **Live TV & Guide**.
 - Multiple glass surface styles: **Normal**, **Glass**, **Liquid Glass**, **Frosted**, and **Smoke**.
-- **6 Selectable Menu & Quick Settings Layouts:** *Split Glass*, *Right-Side Drawer*, *Google TV*, *Apple tvOS*, *Smart Hub Grid*, and *Bottom Dock*, plus **6 Live TV Panel Styles** (*Light Band*, *Glass Box*, *Accent Rail*, *Underline HUD*, *Floating Capsule*, and *Split Vignette*).
+- **6 Selectable Menu & Quick Settings Layouts:** *Split Glass*, *Right-Side Drawer*, *Google Style*, *tvOS Style*, *Smart Hub Grid*, and *Bottom Dock*, plus **6 Live TV Panel Styles** (*Light Band*, *Glass Box*, *Accent Rail*, *Underline HUD*, *Floating Capsule*, and *Split Vignette*).
+- **Live TV Remote Controls:** Press **OK** to open the Channel List, **Left / Right** for the channel info & controls bar, **Hold OK** for the 7-day Horizontal EPG Grid, and **0–9** for direct channel tuning.
 
 ### 6. Built-In TV Utilities
 - **D-Pad TV File Browser:** Browse internal storage and USB drives directly on TV for local `.m3u` / `.m3u8` playlists, XMLTV EPG files, and JSON backups.
@@ -68,9 +69,16 @@ adb install -r GoDreamTV-<version>.apk
 
 ---
 
+## Open-Source Licenses & Notices
+
+- **PHP 8.3.38:** *This product includes PHP software, freely available from <http://www.php.net/software/>* (PHP License v3.01).
+- Built using **OpenSSL** (Apache 2.0), **cURL**, **nghttp2**, and **libxml2** (MIT), alongside **AndroidX**, **Media3 ExoPlayer**, **Coil**, **Kotlinx Serialization**, and **Shizuku** (Apache 2.0).
+
+---
+
 ## Privacy & Disclaimer
 
-- **Privacy:** GoDream TV stores all preferences, app order, playlists, EPG sources, and button mappings locally on your device. Zero ads, zero analytics, and zero personal telemetry are collected or transmitted.
+- **Privacy:** GoDream TV stores all preferences, app order, playlists, EPG sources, and button mappings locally on your device. Zero ads and zero analytics or personal telemetry are collected; optional online feeds, backdrops, and GitHub update checks contact public endpoints only when enabled.
 - **Disclaimer:** GoDream TV is an independent custom launcher and media interface. It does not bundle, host, or endorse any copyrighted TV channels or streams; users are solely responsible for all playlists, EPG sources, and installed apps configured within the launcher.
 
 ---

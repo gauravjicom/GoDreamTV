@@ -47,7 +47,7 @@
 
 Get the latest signed release APK from the **[Releases](https://github.com/gauravjicom/GoDreamTV/releases)** page.
 
-- **Application ID:** `com.googletvdream.launcher`
+- **Application ID:** `com.godreamtv.launcher`
 - **Minimum Android:** Android 8.0 Oreo (API 26)
 - **Compatibility:** ARM (`armeabi-v7a`, plus `arm64-v8a` devices with 32-bit ARM support; built-in PHP 8.3.38 binary targets `armeabi-v7a`)
 - **Target Hardware:** Android TV, Google TV, and AOSP Set-Top Boxes (D-pad remote ready)

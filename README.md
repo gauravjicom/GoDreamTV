@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="GoDream TV" width="720" />
+</p>
+
 # GoDream TV
 
 **GoDream TV** is an ad-free, all-in-one Android TV / Google TV launcher that replaces multiple separate TV utilities in a single fast, customizable experience.
